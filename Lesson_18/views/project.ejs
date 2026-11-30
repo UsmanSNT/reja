@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/project.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">My<span>Project</span></div>
+    <nav>
+      <a href="/">Bosh sahifa</a>
+      <a href="/project" class="active">Loyiha</a>
+      <a href="/gift">Sovg'alar</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-text">
+      <span class="badge">Express + EJS</span>
+      <h1>Birinchi <span class="gradient">web serverim</span></h1>
+      <p>Express framework yordamida qurilgan server. Sahifa EJS shabloni orqali chiqarilmoqda, dizayn esa public papkasidagi CSS fayldan olinmoqda.</p>
+      <div class="buttons">
+        <a href="#features" class="btn primary">Batafsil</a>
+        <a href="/gift" class="btn outline">Sovg'alar bo'limi</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="dots"><i></i><i></i><i></i></div>
+      <pre><code>const express = require("express");
+const app = express();
+
+app.set("view engine", "ejs");
+
+app.get("/project", (req, res) => {
+  res.render("project");
+});
+
+app.listen(2005);</code></pre>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="features" id="features">
+    <h2>Server qanday ishlaydi?</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="icon">1</div>
+        <h3>Kirish kodlari</h3>
+        <p>express.static, express.json va urlencoded middleware'lari ulanadi.</p>
+      </div>
+      <div class="card">
+        <div class="icon">2</div>
+        <h3>Session</h3>
+        <p>Foydalanuvchi sessiyalari uchun ajratilgan bo'lim.</p>
+      </div>
+      <div class="card">
+        <div class="icon">3</div>
+        <h3>Views</h3>
+        <p>EJS shablon dvigateli orqali HTML sahifalar server tomonda yaratiladi.</p>
+      </div>
+      <div class="card">
+        <div class="icon">4</div>
+        <h3>Routing</h3>
+        <p>Har bir manzil (/, /gift, /project) o'z javobini qaytaradi.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 MyProject &mdash; Port: 2005</p>
+  </footer>
+</body>
+</html>
