@@ -1,3 +1,26 @@
+<%
+  // Sahifadagi qo'shimcha ma'lumotlar (user.json da yo'q)
+  const socials = ["facebook", "instagram", "twitter", "linkedin", "youtube", "dribbble"];
+  const languagesLevel = [100, 80, 60];
+  const skillsLevel = [90, 85, 80, 75, 85];
+  const services = [
+    { icon: "web", title: "Web Development", text: "Blog, E-Commerce" },
+    { icon: "uiux", title: "UI/UX Design", text: "Mobile App, Website Design" },
+    { icon: "sound", title: "Sound Design", text: "Voice Over, Beat Making" },
+    { icon: "game", title: "Game Design", text: "Character Design, Props & Objects" },
+    { icon: "photo", title: "Photography", text: "Portrait, Product Photography" },
+  ];
+  const menu = ["home", "resume", "education", "portfolio", "blog", "contact"];
+  const info = [
+    { label: "Age:", value: String(user.age) },
+    { label: "Residence:", value: user.residence },
+    { label: "Freelance:", value: "Available", green: true },
+    { label: "Address:", value: user.adress },
+  ];
+  const languages = user.languages.map((name, i) => ({ name, percent: languagesLevel[i] ?? 50 }));
+  const skills = user.skills.map((name, i) => ({ name, percent: skillsLevel[i] ?? 50 }));
+  const extraSkills = user.extra_skills;
+-%>
 <!DOCTYPE html>
 <html lang="en">
   <head>
