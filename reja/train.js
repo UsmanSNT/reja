@@ -1,20 +1,34 @@
-//MITASK-A
-function countLetter(harf, soz) {
-    let hisob = 0;
+//MITASK-B
 
-    for (let i = 0; i < soz.length; i++) {
-        if (soz[i] === harf) {
-            hisob++;
-        }
+function countDigits(str) {
+  let count = 0;
+
+  for (let i = 0; i < str.length; i++) {
+    const ch = str[i];
+
+    if (ch >= "0" && ch <= "9") {
+      count++;
     }
-    return hisob
+  }
+
+  return count;
 }
 
-console.log(countLetter("e", "engineer"));
+console.log(countDigits("ad2a54y79wet0sfgb9")); // 7
 
+// //MITASK-A
+// function countLetter(harf, soz) {
+//   let hisob = 0;
 
+//   for (let i = 0; i < soz.length; i++) {
+//     if (soz[i] === harf) {
+//       hisob++;
+//     }
+//   }
+//   return hisob;
+// }
 
-
+// console.log(countLetter("e", "engineer"));
 
 // console.log("Jack Ma maslahatlari")
 // const list = [
@@ -50,9 +64,6 @@ console.log(countLetter("e", "engineer"));
 // });
 // console.log("Passed here 1")
 
-
-
-
 // ASYNC function
 // async function maslahatBering(a) {
 //     if(typeof a !== "number") throw new Error("insert a number");
@@ -62,11 +73,11 @@ console.log(countLetter("e", "engineer"));
 //     else if(a > 40 && a <= 50) return list[3];
 //     else if(a > 50 && a <= 60) return list[4];
 //     else {
-            // return new Promise((resolve, reject) => {
-            //     setTimeout(() => {
-            //         resolve(list[5]);
-            //     }, 5000);
-            // })
+// return new Promise((resolve, reject) => {
+//     setTimeout(() => {
+//         resolve(list[5]);
+//     }, 5000);
+// })
 
 //         return list[5];
 //         // setTimeout(function () {
@@ -88,7 +99,7 @@ console.log(countLetter("e", "engineer"));
 // console.log("Passed here 1")
 
 // // call via  async / await
-// async function run() { 
+// async function run() {
 //     let javob = await maslahatBering(20);
 //     console.log("Sizga maslahat:", javob);
 //     javob = await maslahatBering(34);
@@ -103,6 +114,5 @@ console.log(countLetter("e", "engineer"));
 
 // run();
 
-
 // Synchronous hamda Asynchronous
-// Synchronous operatsiyalar to'liq ishga tushib bulgach Asynchronous operatsiyalariga utadi 
+// Synchronous operatsiyalar to'liq ishga tushib bulgach Asynchronous operatsiyalariga utadi
