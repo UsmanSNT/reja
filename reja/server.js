@@ -2,7 +2,7 @@ require("dotenv").config();
 const http = require("http");
 const mongodb = require("mongodb");
 
-const connectionString = process.env.MONGO_URL;
+const connectionString = "mongodb+srv://abdujalilov1499_db_user:JavaScript1!@joseph.noh66tz.mongodb.net/Reja";
 
 let db;
 
