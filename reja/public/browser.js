@@ -35,3 +35,30 @@ document.getElementById("create-form").addEventListener("submit", function (e) {
       console.log("Iltimos qayta urunib kuring, xatolik yuz berdi:");
     });
 });
+
+document.addEventListener("click", function (e) {
+  // delete oper
+  // console.log(e.target);
+  if (e.target.classList.contains("delete-me")) {
+    //  alert("Siz itemni o'chirishni xohlaysizmi?");
+    axios
+      .post("/delete-item", { id: e.target.getAttribute("data-id") })
+      .then((response) => {
+        console.log(response.data);
+        e.target.parentElement.parentElement.remove();
+      })
+      .catch((err) => {
+        console.log("Iltimos qayta urunib kuring, xatolik yuz berdi:");
+      });
+  }
+
+  // edit oper
+  if (e.target.classList.contains("edit-me")) {
+    //  alert("Siz itemni tahrirlashni xohlaysizmi?");
+    if (confirm("Siz itemni tahrirlashni xohlaysizmi?")) {
+      /*     alert("Yes deb bajarildi");
+    } else {
+      alert("No deb bajarildi"); */
+    }
+  }
+});
