@@ -1,7 +1,6 @@
 console.log("server Ishga tushdi");
 
 const express = require("express");
-const res = require("express/lib/response");
 const app = express();
 const path = require("path");
 const fs = require("fs");
@@ -66,7 +65,9 @@ app.post("/delete-item", (req, res) => {
 });
 
 app.get("/", function (req, res) {
-  console.log("user entered /");
+  console.log("STEP2: BACKENDga FRONTENDdan kirish!");
+
+  console.log("STEP3: BACKENDdan DATABASE sorov jonatish!");
   db.collection("plans")
     .find()
     .toArray((err, data) => {
@@ -74,6 +75,9 @@ app.get("/", function (req, res) {
         console.log(err);
         res.end("something went wrong");
       } else {
+        console.log("STEP4: DATABASEdan BACKENDga qaytish!");
+
+        console.log("STEP5: BACKENDda HTML qurib FRONTENDga jonatish!");
         res.render("reja", { items: data });
       }
     });

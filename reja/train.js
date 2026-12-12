@@ -1,5 +1,16 @@
+// TASK-D
+function checkContent(a, b) {
+  let first = a.split("").sort().join("");
+  let second = b.split("").sort().join("");
+
+  return first === second;
+}
+let letters = ["m", "i", "t", "g", "r", "o", "u", "p"];
+
+console.log(checkContent("mitgroup", "gmtiprou"));
+
 // TASK-C
-class Shop {
+/* class Shop {
   constructor(non, lagmon, cola) {
     this.non = non;
     this.lagmon = lagmon;
@@ -48,9 +59,7 @@ shop.qoldiq();
 shop.sotish("non", 3);
 shop.qabul("cola", 4);
 shop.qoldiq();
-
-
-
+*/
 //MITASK-B
 
 // function countDigits(str) {
