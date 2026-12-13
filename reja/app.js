@@ -8,7 +8,6 @@ const fs = require("fs");
 // MongoDB connect
 const db = require("./server").db();
 const mongodb = require("mongodb");
-const { Hmac } = require("crypto");
 
 // 0: user.json ni o'qiymiz (server ishga tushganda bir marta)
 let user;

@@ -1,0 +1,197 @@
+/* Reja sahifasi uchun uslublar (faqat CSS, Bootstrap 4 ustiga) */
+
+:root {
+  --bg-1: #e8ebf7;
+  --bg-2: #d5d9ef;
+  --card: #ffffff;
+  --primary: #4f5bd5;
+  --primary-dark: #3d48b8;
+  --text: #25283d;
+  --muted: #6b7090;
+  --border: #e3e6f3;
+  --danger: #e5484d;
+  --radius: 14px;
+  --shadow: 0 6px 24px rgba(60, 70, 140, 0.12);
+}
+
+/* body da inline style bor, shuning uchun !important */
+body {
+  background: linear-gradient(160deg, var(--bg-1), var(--bg-2)) fixed !important;
+  color: var(--text);
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 720px;
+  padding: 24px 16px 48px;
+}
+
+/* Sarlavha */
+h1.display-4 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  color: var(--text);
+  margin: 12px 0 24px;
+}
+
+/* Yangi reja qo'shish kartasi */
+.jumbotron {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  margin-bottom: 24px;
+}
+
+#create-field {
+  height: 46px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 0 16px;
+  background: #f7f8fd;
+  transition: border-color 0.15s, box-shadow 0.15s, background 0.15s;
+}
+
+#create-field:focus {
+  background: #fff;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(79, 91, 213, 0.15);
+  outline: none;
+}
+
+/* Tugmalar */
+.btn {
+  font-weight: 600;
+  transition: transform 0.1s, box-shadow 0.15s, background 0.15s;
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn-primary {
+  background: var(--primary);
+  border-color: var(--primary);
+  height: 46px;
+  padding: 0 22px;
+  white-space: nowrap;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background: var(--primary-dark);
+  border-color: var(--primary-dark);
+  box-shadow: 0 4px 12px rgba(79, 91, 213, 0.35);
+}
+
+/* Ro'yxat */
+#item-list {
+  gap: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.list-group-item {
+  background: var(--card) !important;
+  color: var(--text);
+  border: 1px solid var(--border) !important;
+  border-radius: var(--radius) !important;
+  box-shadow: 0 2px 8px rgba(60, 70, 140, 0.07);
+  padding: 14px 18px;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.list-group-item:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+.item-text {
+  flex: 1;
+  margin-right: 16px;
+  font-size: 1.02rem;
+  word-break: break-word;
+}
+
+/* Satr ichidagi tugmalar */
+.list-group-item .btn-sm {
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 0.82rem;
+}
+
+.edit-me {
+  background: #eef0fb;
+  border-color: #eef0fb;
+  color: var(--primary);
+}
+
+.edit-me:hover,
+.edit-me:focus {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}
+
+.delete-me {
+  background: #fdecec;
+  border-color: #fdecec;
+  color: var(--danger);
+}
+
+.delete-me:hover,
+.delete-me:focus {
+  background: var(--danger);
+  border-color: var(--danger);
+  color: #fff;
+}
+
+/* Barchasini o'chirish */
+#clean-all {
+  display: block;
+  margin: 8px auto 0;
+  padding: 10px 24px;
+  border-radius: 12px;
+  background: transparent;
+  border: 2px solid var(--danger);
+  color: var(--danger);
+}
+
+#clean-all:hover,
+#clean-all:focus {
+  background: var(--danger);
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(229, 72, 77, 0.35);
+}
+
+/* Mobil */
+@media (max-width: 520px) {
+  h1.display-4 {
+    font-size: 1.7rem;
+  }
+
+  .jumbotron .d-flex {
+    flex-direction: column;
+    align-items: stretch !important;
+  }
+
+  #create-field {
+    margin: 0 0 10px 0 !important;
+  }
+
+  .btn-primary {
+    width: 100%;
+  }
+
+  .list-group-item {
+    flex-direction: column;
+    align-items: flex-start !important;
+    gap: 10px;
+  }
+
+  .item-text {
+    margin-right: 0;
+  }
+}
