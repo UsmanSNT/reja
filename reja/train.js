@@ -1,4 +1,5 @@
 // TASK-D
+/*
 function checkContent(a, b) {
   let first = a.split("").sort().join("");
   let second = b.split("").sort().join("");
@@ -8,6 +9,7 @@ function checkContent(a, b) {
 let letters = ["m", "i", "t", "g", "r", "o", "u", "p"];
 
 console.log(checkContent("mitgroup", "gmtiprou"));
+*/
 
 // TASK-C
 /* class Shop {
