@@ -1,3 +1,29 @@
+// MITASK-D
+
+function findDoublers(str) {
+  if (typeof str !== "string") {
+    throw new TypeError("findDoublers: argument must be a string");
+  }
+
+  const seen = new Set();
+
+  for (const char of str.toLowerCase()) {
+    // faqat harflar tekshiriladi (bo'sh joy, raqam, belgilar hisobga olinmaydi)
+    if (!/\p{L}/u.test(char)) continue;
+
+    if (seen.has(char)) return true;
+    seen.add(char);
+  }
+
+  return false;
+}
+
+console.log(findDoublers("hello")); // true  ("l" 2 marta)
+console.log(findDoublers("Joseph")); // false
+console.log(findDoublers("Anor")); // true  ("A" va "a" bir xil harf)
+console.log(findDoublers("arra")); // false (bo'sh joylar hisoblanmaydi)
+console.log(findDoublers("")); // false
+
 // TASK-D
 /*
 function checkContent(a, b) {
